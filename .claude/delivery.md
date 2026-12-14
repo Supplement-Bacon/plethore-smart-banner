@@ -4,8 +4,7 @@
      CLAUDE.md and the AIDD project memory it loads (aidd_docs/memory/). It describes how to
      deliver on this codebase; it grants no permission. Mode, slots and base branch live in
      .github/workflows/deliver.yml.
-     This repository has no CLAUDE.md and no aidd_docs/memory/ yet: they must be generated (AIDD's
-     project-memory) before any delivery, and the stack and conventions then move there.
+     CLAUDE.md and aidd_docs/memory/ hold the stack and conventions.
      The caller workflow (.github/workflows/deliver.yml) is not set up yet: no agent delivers
      here yet. -->
 
@@ -35,8 +34,8 @@ vanilla JavaScript without dependencies. Nothing here needs Docker (masked from 
 ## Checks to run before opening a pull request
 
 The repository has no check command and no CI on pull requests: `deploy-embed.yml` only publishes
-`dist/embed.js` when it changes on `dev` (staging) or `main` (production). Until AIDD's coding
-assertions name commands, a pull request holds these rules:
+`dist/embed.js` when it changes on `dev` (staging) or `main` (production). The commands that verify
+these rules are in `aidd_docs/memory/coding-assertions.md`; a pull request holds these rules:
 
 - `dist/embed.js` stays byte-identical to `embed/embed.js`: a change to one is copied to the other.
 - A behaviour shared by both channels (mobile viewport only, six months hidden once dismissed,

@@ -34,7 +34,8 @@ Both channels read the same account data: `https://smart-banner.pletho.re/{accou
 Notes:
 
 - On activation the account slug defaults to the build-time placeholder
-  `%%DEFAULT_ACCOUNT_SLUG%%`, replaced by the packaging step per client.
+  `%%DEFAULT_ACCOUNT_SLUG%%`, replaced per client when the plugin is packaged
+  (the packaging is not in this repository).
 - The plugin auto-updates against
   `https://smart-banner.pletho.re/plugin-metadata.json`.
 
